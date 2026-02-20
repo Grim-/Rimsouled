@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <TraitDef>
+      <defName>IronBody_Bloodforged</defName>
+      <commonality>0.1</commonality>
+      <degreeDatas>
+        <li>
+          <label>Bloodforged Iron Body</label>
+          <description>This sacred artist possesses a body forged for survival. {PAWN_pronoun} regenerates wounds at an unnatural rate and is immune to poisons, but pays for it with a ravenous, unending hunger.</description>
+          <statOffsets>
+            <ToxicResistance>1.0</ToxicResistance>
+          </statOffsets>
+          <statFactors>
+            <InjuryHealingFactor>4.0</InjuryHealingFactor>
+            <HungerRateMultiplier>3.0</HungerRateMultiplier>
+          </statFactors>
+        </li>
+      </degreeDatas>
+      <conflictingTraits>
+        <li>IronBody_Raindrop</li>
+        <li>IronBody_Steelborn</li>
+        <li>IronBody_Drifting</li>
+      </conflictingTraits>
+    </TraitDef>
+
+    <TraitDef>
+      <defName>IronBody_Raindrop</defName>
+      <commonality>0.1</commonality>
+      <degreeDatas>
+        <li>
+          <label>Raindrop Iron Body</label>
+          <description>Built for explosive speed, this body moves like a sudden storm. While {PAWN_pronoun} can dodge attacks with ease, {PAWN_possessive} physique relies on evasion over durability and has a low pain threshold.</description>
+          <statOffsets>
+            <MoveSpeed>2.0</MoveSpeed>
+            <PainShockThreshold>-0.15</PainShockThreshold>
+          </statOffsets>
+          <statFactors>
+            <MeleeDodgeChance>2.0</MeleeDodgeChance>
+            <IncomingDamageFactor>1.1</IncomingDamageFactor>
+          </statFactors>
+        </li>
+      </degreeDatas>
+      <conflictingTraits>
+        <li>IronBody_Bloodforged</li>
+        <li>IronBody_Steelborn</li>
+        <li>IronBody_Drifting</li>
+      </conflictingTraits>
+    </TraitDef>
+
+    <TraitDef>
+      <defName>IronBody_Steelborn</defName>
+      <commonality>0.1</commonality>
+      <degreeDatas>
+        <li>
+          <label>Steelborn Iron Body</label>
+          <description>A fortress of muscle and madra. {PAWN_possessive} skin is as hard as armor and {PAWN_pronoun} cannot be easily staggered, but the incredible density of {PAWN_possessive} body makes movement slow and heavy.</description>
+          <statOffsets>
+            <ArmorRating_Sharp>0.30</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.30</ArmorRating_Blunt>
+            <MoveSpeed>-1.0</MoveSpeed>
+            <Mass>20</Mass>
+          </statOffsets>
+          <statFactors>
+            <StaggerDurationFactor>0.0</StaggerDurationFactor>
+          </statFactors>
+        </li>
+      </degreeDatas>
+      <conflictingTraits>
+        <li>IronBody_Bloodforged</li>
+        <li>IronBody_Raindrop</li>
+        <li>IronBody_Drifting</li>
+      </conflictingTraits>
+    </TraitDef>
+
+    <TraitDef>
+      <defName>IronBody_Drifting</defName>
+      <commonality>0.1</commonality>
+      <degreeDatas>
+        <li>
+          <label>Drifting Iron Body</label>
+          <description>Ideally suited for traversing the world, this body flows around obstacles like smoke. {PAWN_pronoun} moves effortlessly through difficult terrain, but lacks the physical leverage for heavy lifting or heavy blows.</description>
+          <statOffsets>
+            <CarryingCapacity>-25</CarryingCapacity>
+          </statOffsets>
+          <statFactors>
+            <MoveSpeed>1.3</MoveSpeed>
+            <MeleeDamageFactor>0.8</MeleeDamageFactor>
+          </statFactors>
+        </li>
+      </degreeDatas>
+      <conflictingTraits>
+        <li>IronBody_Bloodforged</li>
+        <li>IronBody_Raindrop</li>
+        <li>IronBody_Steelborn</li>
+      </conflictingTraits>
+    </TraitDef>
+
+</Defs>

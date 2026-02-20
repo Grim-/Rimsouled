@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <EMF.AbilityResourceDef Name="BaseMadraResource">
+    <defName>Madra</defName>
+    <label>Madra</label>
+    <resourceName>madra</resourceName>
+    <maxStat>Stat_Madra</maxStat>
+    <regenStat>Stat_MadraRegen</regenStat>
+    <regenSpeedStat>Stat_MadraCyclingEfficiency</regenSpeedStat>
+    <costMult>Stat_MadraCostFactor</costMult>
+    <costMultStatDefault>1</costMultStatDefault>
+    <baseScalingMultiplier>1</baseScalingMultiplier>
+    <maxScalingMultiplier>20</maxScalingMultiplier>
+    <barColor>(0.2, 0.4, 1.0)</barColor>
+  </EMF.AbilityResourceDef>
+</Defs>

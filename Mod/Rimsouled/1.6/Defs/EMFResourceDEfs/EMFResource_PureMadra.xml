@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <EMF.AbilityResourceDef ParentName="BaseMadraResource">
+    <defName>Rimsouled_PureMadra</defName>
+    <label>Pure Madra</label>
+    <resourceName>pure madra</resourceName>
+    <barColor>(0.2, 0.4, 1.0)</barColor>
+  </EMF.AbilityResourceDef>
+
+</Defs>

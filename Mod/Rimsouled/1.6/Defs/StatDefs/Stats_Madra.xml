@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <StatDef>
+    <defName>Stat_Madra</defName>
+    <label>Madra capacity</label>
+    <category>PawnMisc</category>
+    <description>The total amount of spiritual energy contained within the sacred artist's core.</description>
+    <defaultBaseValue>150</defaultBaseValue>
+    <minValue>1</minValue>
+    <maxValue>100000</maxValue>
+    <toStringStyle>Integer</toStringStyle>
+    <showOnPawns>true</showOnPawns>
+  </StatDef>
+
+  <StatDef>
+    <defName>Stat_MadraRegen</defName>
+    <label>Madra recovery rate</label>
+    <category>PawnMisc</category>
+    <description>The rate at which the core naturally replenishes its madra reserves over time.</description>
+    <defaultBaseValue>5</defaultBaseValue>
+    <minValue>0</minValue>
+    <maxValue>1000</maxValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <showOnPawns>true</showOnPawns>
+  </StatDef>
+
+  <StatDef>
+    <defName>Stat_MadraCyclingEfficiency</defName>
+    <label>Cycling efficiency</label>
+    <category>PawnMisc</category>
+    <description>How effectively the sacred artist processes vital aura or recovers madra while using a cycling technique.</description>
+    <defaultBaseValue>5</defaultBaseValue>
+    <minValue>0</minValue>
+    <maxValue>1000</maxValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <showOnPawns>true</showOnPawns>
+  </StatDef>
+
+  <StatDef>
+    <defName>Stat_MadraCostFactor</defName>
+    <label>Madra cost factor</label>
+    <category>PawnMisc</category>
+    <description>A multiplier applied to the madra cost of techniques. Lower values represent greater spiritual control.</description>
+    <defaultBaseValue>5</defaultBaseValue>
+    <minValue>0</minValue>
+    <maxValue>1000</maxValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <showOnPawns>true</showOnPawns>
+  </StatDef>
+
+  <StatDef>
+    <defName>Stat_WayChannelSpeed</defName>
+    <label>Way channeling speed</label>
+    <category>PawnMisc</category>
+    <description>The speed at which a connection to the Way can be established to manifest an Icon or traverse space.</description>
+    <defaultBaseValue>5</defaultBaseValue>
+    <minValue>0</minValue>
+    <maxValue>1000</maxValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <showOnPawns>true</showOnPawns>
+  </StatDef>
+
+  <StatDef>
+    <defName>Stat_Authority</defName>
+    <label>Authority</label>
+    <category>PawnMisc</category>
+    <description>The weight of a sacred artist's willpower and their conceptual connection to reality.</description>
+    <defaultBaseValue>5</defaultBaseValue>
+    <minValue>0</minValue>
+    <maxValue>1000</maxValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <showOnPawns>true</showOnPawns>
+  </StatDef>
+
+</Defs>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>Rimsouled_Core</defName>
+    <label>Core</label>
+    <labelNoun>a spiritual core</labelNoun>
+    <description>The spiritual core of a sacred artist.</description>
+    <addedPartProps>
+      <solid>false</solid>
+      <partEfficiency>1.10</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+  </HediffDef>
+
+</Defs>

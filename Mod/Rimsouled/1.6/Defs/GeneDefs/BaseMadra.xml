@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <EMF.BasicResourceGeneDef Name="Rimsouled_BaseManaGene">
+    <defName>Rimsouled_Madra</defName>
+    <label>Madra</label>
+    <primaryResourceDef>Madra</primaryResourceDef>
+    <description>All creatures have access to mana, only humans practice magic however.</description>
+    <customEffectDescriptions>
+      <li>All creatures have access to mana, only humans practice magic however.</li>
+    </customEffectDescriptions>
+    <resourceGizmoThresholds>
+      <li>0.25</li>
+      <li>0.5</li>
+      <li>0.75</li>
+    </resourceGizmoThresholds>
+    <resourceGizmoType>EMF.GeneGizmo_PrimaryResource</resourceGizmoType>
+    <showGizmoOnWorldView>false</showGizmoOnWorldView>
+    <showGizmoWhenDrafted>true</showGizmoWhenDrafted>
+    <iconPath>Skills/ManaUser</iconPath>
+    <selectionWeight>0.2</selectionWeight>
+    <displayCategory>Hemogen</displayCategory>
+    <displayOrderInCategory>-2</displayOrderInCategory>
+    <minAgeActive>3</minAgeActive>
+    <resourceLossPerDay>0</resourceLossPerDay>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>0</biostatMet>
+  </EMF.BasicResourceGeneDef>
+
+</Defs>

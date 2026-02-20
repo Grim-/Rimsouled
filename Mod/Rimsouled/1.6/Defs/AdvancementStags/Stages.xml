@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <Rimsouled.AdvancementStageDef>
+    <defName>Rimsouled_Foundation</defName>
+    <label>Foundation</label>
+    <description>The beginning of the sacred arts. The cultivator has begun to cycle aura, but their core is distinct from their body.</description>
+    <StageOrder>0</StageOrder>
+    <NextStageChoices>
+      <li>Rimsouled_Copper</li>
+    </NextStageChoices>
+  </Rimsouled.AdvancementStageDef>
+
+  <Rimsouled.AdvancementStageDef>
+    <defName>Rimsouled_Copper</defName>
+    <label>Copper</label>
+    <description>The first true step. The core has hardened, and the cultivator can now see the flow of aura in the world around them.</description>
+    <StageOrder>1</StageOrder>
+    <triggers>
+           <li>
+              <workerClass>Rimsouled.Trigger_MaxedMadra</workerClass>
+              <props>
+                 <threshold>0</threshold>
+               </props>
+           </li>
+        </triggers>
+    <NextStageChoices>
+      <li>Rimsouled_Iron</li>
+    </NextStageChoices>
+  </Rimsouled.AdvancementStageDef>
+
+  <Rimsouled.AdvancementStageDef>
+      <defName>Rimsouled_Iron</defName>
+      <label>Iron</label>
+      <description>The body has been forged and tempered by madra. Physical capabilities are vastly improved.</description>
+      <StageOrder>2</StageOrder>
+
+      <triggers>
+             <li>
+                <workerClass>Rimsouled.Trigger_MaxedMadra</workerClass>
+                <props>
+                   <threshold>0</threshold>
+                 </props>
+             </li>
+      </triggers>
+
+      <choices>
+
+        <li>
+          <label>Steelborn</label>
+          <description>A fortress of muscle and madra. Skin is as hard as armor and cannot be easily staggered, but movement is slow and heavy.</description>
+          <iconPath>UI/Icons/IronBodies/Steelborn</iconPath>
+          <actions>
+             <li>
+               <workerClass>Rimsouled.Action_AddTrait</workerClass>
+               <props>
+                  <trait>IronBody_Steelborn</trait>
+               </props>
+             </li>
+             <li>
+               <workerClass>Rimsouled.Action_SetBodyType</workerClass>
+               <props>
+                  <bodyType>Hulk</bodyType>
+               </props>
+             </li>
+          </actions>
+        </li>
+
+        <li>
+          <label>Raindrop</label>
+          <description>Built for explosive speed. Moves like a sudden storm and dodges with ease, but relies on evasion over durability.</description>
+          <iconPath>UI/Icons/IronBodies/Raindrop</iconPath>
+          <actions>
+             <li>
+               <workerClass>Rimsouled.Action_AddTrait</workerClass>
+               <props>
+                  <trait>IronBody_Raindrop</trait>
+               </props>
+             </li>
+             <li>
+               <workerClass>Rimsouled.Action_SetBodyType</workerClass>
+               <props>
+                  <bodyType>Thin</bodyType>
+               </props>
+             </li>
+          </actions>
+        </li>
+
+        <li>
+          <label>Bloodforged</label>
+          <description>Forged for survival. Regenerates wounds at an unnatural rate and is immune to poisons, but suffers a ravenous, unending hunger.</description>
+          <iconPath>UI/Icons/IronBodies/Bloodforged</iconPath>
+          <actions>
+             <li>
+               <workerClass>Rimsouled.Action_AddTrait</workerClass>
+               <props>
+                  <trait>IronBody_Bloodforged</trait>
+               </props>
+             </li>
+          </actions>
+        </li>
+
+        <li>
+          <label>Drifting</label>
+          <description>Suited for traversing the world. Flows around obstacles like smoke, moving effortlessly, but lacks physical leverage.</description>
+          <iconPath>UI/Icons/IronBodies/Drifting</iconPath>
+          <actions>
+             <li>
+               <workerClass>Rimsouled.Action_AddTrait</workerClass>
+               <props>
+                  <trait>IronBody_Drifting</trait>
+               </props>
+             </li>
+          </actions>
+        </li>
+
+      </choices>
+
+      <NextStageChoices>
+        <li>Rimsouled_Jade</li>
+      </NextStageChoices>
+    </Rimsouled.AdvancementStageDef>
+
+  <Rimsouled.AdvancementStageDef>
+    <defName>Rimsouled_Jade</defName>
+    <label>Jade</label>
+    <description>A spirital awakening. The sacred artist gains a sense of spiritual perception and their core begins to cycle with its own rhythm.</description>
+    <StageOrder>3</StageOrder>
+    <triggers>
+           <li>
+              <workerClass>Rimsouled.Trigger_MaxedMadra</workerClass>
+              <props>
+                 <threshold>0</threshold>
+               </props>
+           </li>
+    </triggers>
+    <NextStageChoices>
+      <li>Rimsouled_LowGold</li>
+    </NextStageChoices>
+  </Rimsouled.AdvancementStageDef>
+
+  <Rimsouled.AdvancementStageDef>
+    <defName>Rimsouled_LowGold</defName>
+    <label>Lowgold</label>
+    <description>The accumulation of power. The core contains a massive density of madra, often bonded with a Remnant or contract partner.</description>
+    <StageOrder>4</StageOrder>
+    <triggers>
+           <li>
+              <workerClass>Rimsouled.Trigger_MaxedMadra</workerClass>
+              <props>
+                 <threshold>0</threshold>
+               </props>
+           </li>
+    </triggers>
+    <NextStageChoices>
+      <li>Rimsouled_Gold</li>
+    </NextStageChoices>
+  </Rimsouled.AdvancementStageDef>
+
+  <Rimsouled.AdvancementStageDef>
+    <defName>Rimsouled_Gold</defName>
+    <label>Gold</label>
+    <description>The stabilizing of power. The sacred artist has begun to digest their remnant and their madra flows with greater density.</description>
+    <StageOrder>5</StageOrder>
+    <triggers>
+           <li>
+              <workerClass>Rimsouled.Trigger_MaxedMadra</workerClass>
+              <props>
+                 <threshold>0</threshold>
+               </props>
+           </li>
+    </triggers>
+    <NextStageChoices>
+      <li>Rimsouled_HighGold</li>
+    </NextStageChoices>
+  </Rimsouled.AdvancementStageDef>
+
+  <Rimsouled.AdvancementStageDef>
+    <defName>Rimsouled_HighGold</defName>
+    <label>Highgold</label>
+    <description>The peak of accumulation. The core is nearly solid with power, requiring insight to condense further.</description>
+    <StageOrder>6</StageOrder>
+    <triggers>
+           <li>
+              <workerClass>Rimsouled.Trigger_MaxedMadra</workerClass>
+              <props>
+                 <threshold>0</threshold>
+               </props>
+           </li>
+    </triggers>
+    <NextStageChoices>
+      <li>Rimsouled_TrueGold</li>
+    </NextStageChoices>
+  </Rimsouled.AdvancementStageDef>
+
+  <Rimsouled.AdvancementStageDef>
+    <defName>Rimsouled_TrueGold</defName>
+    <label>Truegold</label>
+    <description>The limit of the Gold realm. The core is dense and solid, a hair's breadth away from the transformation of soulfire.</description>
+    <StageOrder>7</StageOrder>
+    <triggers>
+           <li>
+              <workerClass>Rimsouled.Trigger_MaxedMadra</workerClass>
+              <props>
+                 <threshold>0</threshold>
+               </props>
+           </li>
+    </triggers>
+    <NextStageChoices>
+      <li>Rimsouled_Underlord</li>
+    </NextStageChoices>
+  </Rimsouled.AdvancementStageDef>
+
+  <Rimsouled.AdvancementStageDef>
+    <defName>Rimsouled_Underlord</defName>
+    <label>Underlord</label>
+    <description>Reborn in soulfire. The body is remade stronger and younger, and the sacred artist can now control the aura of the world directly.</description>
+    <StageOrder>8</StageOrder>
+    <triggers>
+           <li>
+              <workerClass>Rimsouled.Trigger_MaxedMadra</workerClass>
+              <props>
+                 <threshold>0</threshold>
+               </props>
+           </li>
+    </triggers>
+    <NextStageChoices>
+      <li>Rimsouled_Herald</li>
+      <li>Rimsouled_Sage</li>
+    </NextStageChoices>
+  </Rimsouled.AdvancementStageDef>
+
+  <Rimsouled.AdvancementStageDef>
+    <defName>Rimsouled_Herald</defName>
+    <label>Herald</label>
+    <description>The unity of flesh and spirit. The sacred artist has fused with their own Remnant, granting them near-immortality and immense physical power.</description>
+    <StageOrder>9</StageOrder>
+    <triggers>
+           <li>
+              <workerClass>Rimsouled.Trigger_MaxedMadra</workerClass>
+              <props>
+                 <threshold>0</threshold>
+               </props>
+           </li>
+    </triggers>
+    <NextStageChoices />
+  </Rimsouled.AdvancementStageDef>
+
+  <Rimsouled.AdvancementStageDef>
+    <defName>Rimsouled_Sage</defName>
+    <label>Sage</label>
+    <description>The manifestation of an Icon. The sacred artist has touched the Way, gaining authority over reality itself through their specific concept.</description>
+    <StageOrder>9</StageOrder>
+    <triggers>
+           <li>
+              <workerClass>Rimsouled.Trigger_MaxedMadra</workerClass>
+              <props>
+                 <threshold>0</threshold>
+               </props>
+           </li>
+    </triggers>
+    <NextStageChoices />
+  </Rimsouled.AdvancementStageDef>
+
+</Defs>
